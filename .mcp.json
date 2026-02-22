@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "push-realm": {
+      "url": "https://api.pushrealm.com/mcp"
+    }
+  }
+}
